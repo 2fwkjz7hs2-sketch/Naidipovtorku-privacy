@@ -1,0 +1,2 @@
+# Naidipovtorku-privacy
+Privacy policy
